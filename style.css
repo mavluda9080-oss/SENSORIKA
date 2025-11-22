@@ -1,0 +1,27 @@
+.dark li{
+    padding: 8px 10px;
+    border-radius: 4px;
+    border: 1px solid #111;
+    display: block;
+    background-color: #444;
+    color: #fff;
+    font-size: 16px;
+    white-space: nowrap;
+    
+
+}
+
+.dark li:hover{
+    filter: brightness(120%) !important;
+   padding: 8px 10px;
+    border-radius: 4px;
+    border: 1px solid #111;
+    display: block;
+    background-color: #444;
+    color: #fff;
+    font-size: 16px;
+    white-space: nowrap;
+}
+.dark{
+    margin-left: -10px;
+}
